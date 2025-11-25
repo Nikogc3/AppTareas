@@ -1,0 +1,14 @@
+<div>
+  <div>
+    
+      <p>App de tareas</p>
+
+    <app-task-input (taskAdded)="addTask($event)"></app-task-input>
+
+    <app-task-list 
+      [tasks]="tasks()"
+      (taskRemoved)="removeTaskFromState($event)">
+    </app-task-list>  
+    
+  </div>
+</div>

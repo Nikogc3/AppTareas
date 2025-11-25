@@ -1,0 +1,21 @@
+<div>
+  <p>Lista de Tareas</p>
+  
+  <ul>
+    @for (task of tasks; track task.id) {
+      <li>
+        <p>{{ task.description }}</p>
+        
+        <button 
+          (click)="removeTask(task.id)"
+          aria-label="Eliminar tarea">
+          ❌
+        </button>
+      </li>
+    } @empty {
+      <p>No hay tareas pendientes</p>
+    }
+  </ul>
+
+  <p>({{ tasks.length }})</p>
+</div>

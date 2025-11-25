@@ -1,0 +1,17 @@
+<div>
+  <p>Añadir Nueva Tarea</p>
+  
+  <form (ngSubmit)="addTask()">
+    
+    <input
+      type="text"
+      placeholder="Descripción de la tarea"
+      [(ngModel)]="TaskDescription"
+      name="taskInput"
+    />
+    
+    <button type="submit" [disabled]="!TaskDescription.trim()">
+      Agregar
+    </button>
+  </form>
+</div>
